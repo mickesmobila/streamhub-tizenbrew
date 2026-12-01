@@ -1,0 +1,15 @@
+{
+  "name": "streamhub-tizenbrew",
+  "appName": "StreamHub",
+  "version": "1.2.0",
+  "description": "StreamHub i TV-läge på Samsung TV via TizenBrew, öppnar installerade streamingappar",
+  "packageType": "mods",
+  "websiteURL": "https://mystreamhub.lovable.app/?tv=1",
+  "main": "mod.js",
+  "keys": [
+    "MediaPlayPause",
+    "ColorF0Red"
+  ],
+  "license": "MIT",
+  "serviceFile": "service.js"
+}
